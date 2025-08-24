@@ -1,0 +1,15 @@
+[project]
+name = "shopping-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AhmedHKhan18", email = "ahmed.18hassan.18@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chainlit>=2.6.2",
+    "dotenv>=0.9.9",
+    "openai-agents>=0.2.3",
+    "requests>=2.32.4",
+]
